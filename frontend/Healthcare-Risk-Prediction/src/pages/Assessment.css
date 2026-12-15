@@ -1,0 +1,467 @@
+
+/* =====================================
+   HEALTHAI - BABY PINK ASSESSMENT PAGE
+===================================== */
+
+.assessment-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7fa 0%, #fff0f5 50%, #fff8fb 100%);
+  color: #493342;
+  font-family: inherit;
+}
+
+/* HEADER */
+
+.assessment-header {
+  min-height: 76px;
+  padding: 0 6%;
+  background: rgba(255, 255, 255, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #f7dce7;
+  box-shadow: 0 3px 18px rgba(190, 100, 140, 0.05);
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #8b6578;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.back-button:hover {
+  color: #d85c91;
+  transform: translateX(-3px);
+}
+
+.assessment-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d85c91;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.assessment-brand strong {
+  color: #f19abd;
+}
+
+/* MAIN CONTENT */
+
+.assessment-main {
+  max-width: 1050px;
+  margin: 45px auto;
+  padding: 0 24px 45px;
+}
+
+/* PAGE TITLE */
+
+.assessment-label {
+  display: inline-block;
+  color: #d85c91;
+  background: #ffe5ef;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.assessment-title h1 {
+  font-size: 31px;
+  margin: 15px 0 10px;
+  color: #493342;
+  font-weight: 750;
+}
+
+.assessment-title p {
+  color: #967d8b;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 650px;
+}
+
+/* FORM CARD */
+
+.assessment-form {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #f6dce7;
+  border-radius: 20px;
+  padding: 32px;
+  margin-top: 30px;
+  box-shadow: 0 12px 40px rgba(196, 105, 145, 0.09);
+  animation: assessmentFadeIn 0.6s ease;
+}
+
+/* FORM SECTIONS */
+
+.form-section {
+  margin-bottom: 38px;
+}
+
+.form-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 26px;
+  color: #dc6c9a;
+}
+
+.form-heading-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffe2ed, #fff0f6);
+  color: #d85c91;
+  box-shadow: 0 4px 12px rgba(216, 92, 145, 0.08);
+}
+
+.form-section-heading h2 {
+  color: #573b4c;
+  font-size: 18px;
+  margin: 0 0 5px;
+  font-weight: 700;
+}
+
+.form-section-heading p {
+  color: #a58c9b;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* INPUT GRID */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 23px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 650;
+  color: #705466;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #f0d9e4;
+  border-radius: 10px;
+  background: #fffafd;
+  color: #493342;
+  outline: none;
+  font-size: 13px;
+  transition: all 0.25s ease;
+}
+
+.form-group input:hover,
+.form-group select:hover {
+  border-color: #e9a9c5;
+  background: #fff8fb;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #e477a5;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(228, 119, 165, 0.13);
+}
+
+.form-group input::placeholder {
+  color: #c0aab7;
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+.form-group input:disabled,
+.form-group select:disabled {
+  background: #fff0f6;
+  color: #967d8b;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+.form-group input[readonly] {
+  background: #fff0f6;
+  color: #806477;
+  cursor: default;
+}
+
+/* PATIENT ACCOUNT SELECTION */
+
+.patient-select-group {
+  margin-bottom: 24px;
+}
+
+.patient-select-group select {
+  cursor: pointer;
+}
+
+.dataset-scope-note {
+  display: block;
+  margin-top: 7px;
+  color: #967d8b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* INFORMATION NOTE */
+
+.form-note {
+  display: flex;
+  gap: 13px;
+  padding: 17px;
+  background: linear-gradient(135deg, #fff0f6, #fff8fb);
+  border: 1px solid #f5d4e2;
+  border-radius: 12px;
+  color: #d85c91;
+  align-items: flex-start;
+}
+
+.form-note svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.form-note p {
+  margin: 0;
+  color: #906d80;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ERROR MESSAGE */
+
+.assessment-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: #fff0f0;
+  border: 1px solid #f3c5c5;
+  color: #b94343;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ACTION BUTTONS */
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.reset-button,
+.submit-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 21px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+  transition: all 0.25s ease;
+}
+
+.reset-button {
+  background: white;
+  border: 1px solid #efd5e1;
+  color: #8b6578;
+}
+
+.reset-button:hover {
+  background: #fff1f6;
+  border-color: #e9a9c5;
+  transform: translateY(-2px);
+}
+
+.submit-button {
+  background: linear-gradient(135deg, #e879a5, #d85c91);
+  border: 1px solid #d85c91;
+  color: white;
+  box-shadow: 0 5px 15px rgba(216, 92, 145, 0.2);
+}
+
+.submit-button:hover {
+  background: linear-gradient(135deg, #dc6698, #c94b83);
+  box-shadow: 0 8px 20px rgba(216, 92, 145, 0.28);
+  transform: translateY(-2px);
+}
+
+.reset-button:disabled,
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ANIMATION */
+
+@keyframes assessmentFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .assessment-header {
+    padding: 15px 20px;
+  }
+
+  .assessment-main {
+    margin-top: 30px;
+    padding: 0 18px 35px;
+  }
+
+  .assessment-form {
+    padding: 24px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .assessment-title h1 {
+    font-size: 27px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .assessment-header {
+    min-height: 68px;
+    padding: 12px 15px;
+  }
+
+  .assessment-brand {
+    font-size: 19px;
+  }
+
+  .back-button {
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .assessment-main {
+    margin-top: 25px;
+    padding: 0 14px 30px;
+  }
+
+  .assessment-title h1 {
+    font-size: 23px;
+  }
+
+  .assessment-title p {
+    font-size: 13px;
+  }
+
+  .assessment-form {
+    padding: 19px;
+    border-radius: 15px;
+  }
+
+  .form-section-heading h2 {
+    font-size: 16px;
+  }
+
+  .form-group input,
+  .form-group select {
+    height: 46px;
+  }
+
+  .form-note {
+    padding: 13px;
+  }
+
+  .patient-select-group {
+    margin-bottom: 20px;
+  }
+
+  .form-actions {
+    margin-top: 24px;
+  }
+}
+
+/* Patient ID field with a dedicated copy action */
+.patient-id-copy-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.patient-id-copy-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.patient-id-copy-row button {
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 9px;
+  padding: 12px 16px;
+  background: #8b5cf6;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.patient-id-copy-row button:hover {
+  background: #7544dc;
+}
+
+@media (max-width: 480px) {
+  .patient-id-copy-row {
+    align-items: stretch;
+  }
+  .patient-id-copy-row button {
+    padding: 10px;
+  }
+}

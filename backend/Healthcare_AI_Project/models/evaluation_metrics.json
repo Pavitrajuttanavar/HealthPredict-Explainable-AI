@@ -1,0 +1,96 @@
+{
+  "selected_model": "Calibrated Logistic Regression",
+  "calibration": "Sigmoid calibration (5-fold internal CV)",
+  "dataset_name": "Pima Indians Diabetes Database (NIDDK source cohort)",
+  "dataset_rows": 768,
+  "class_counts": {
+    "non_diabetic_0": 500,
+    "diabetic_1": 268
+  },
+  "features": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "excluded_features": {
+    "Pregnancies": "The source has lifetime pregnancy count; the app asks current pregnant yes/no. They are not equivalent, so it is not used.",
+    "Gender": "All records in this source cohort are female."
+  },
+  "cross_validation": {
+    "method": "5-fold stratified cross-validation on the uncalibrated pipeline",
+    "roc_auc_mean": 0.8284,
+    "roc_auc_std": 0.027,
+    "fold_scores": [
+      0.8183,
+      0.8635,
+      0.8563,
+      0.8098,
+      0.794
+    ]
+  },
+  "holdout_test_metrics": {
+    "accuracy": 0.7208,
+    "precision": 0.6222,
+    "recall": 0.5185,
+    "f1_score": 0.5657,
+    "roc_auc": 0.7952,
+    "brier_score": 0.1783,
+    "confusion_matrix_labels_0_1": [
+      [
+        83,
+        17
+      ],
+      [
+        26,
+        28
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7614678899082569,
+        "recall": 0.83,
+        "f1-score": 0.7942583732057417,
+        "support": 100.0
+      },
+      "1": {
+        "precision": 0.6222222222222222,
+        "recall": 0.5185185185185185,
+        "f1-score": 0.5656565656565656,
+        "support": 54.0
+      },
+      "accuracy": 0.7207792207792207,
+      "macro avg": {
+        "precision": 0.6918450560652396,
+        "recall": 0.6742592592592592,
+        "f1-score": 0.6799574694311536,
+        "support": 154.0
+      },
+      "weighted avg": {
+        "precision": 0.7126414869534134,
+        "recall": 0.7207792207792207,
+        "f1-score": 0.7140992978313553,
+        "support": 154.0
+      }
+    },
+    "test_rows": 154
+  },
+  "risk_bands": {
+    "low": "model probability < 0.34",
+    "moderate": "0.34 <= model probability < 0.67",
+    "high": "model probability >= 0.67",
+    "note": "Illustrative display bands only; not clinically validated or diagnostic."
+  },
+  "dataset_limitations": [
+    "768 women aged 21+ of Pima Indian heritage.",
+    "The source outcome represents diabetes status in this cohort, not universal future risk.",
+    "Not validated for male patients, people under 21, pregnant patients, or other populations.",
+    "Current pregnancy yes/no is recorded for context only and is not a model feature.",
+    "Zero-coded missing clinical measurements are median-imputed.",
+    "Internal holdout and cross-validation are not external clinical validation.",
+    "Educational prototype only; not for diagnosis, treatment, or medical decisions."
+  ]
+}
