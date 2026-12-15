@@ -1,0 +1,27 @@
+REQUESTED UI FIXES
+
+1) Pregnancy status:
+   Assessment.jsx now offers only the two actual choices:
+   - Yes
+   - No
+   There is no "Prefer not to say" option.
+
+2) Patient sign in:
+   Login.jsx shows only:
+   - Patient ID
+   - Password
+   Doctor sign-in remains unchanged (Full Name, Email Address, Password).
+   Patient sign-up remains unchanged.
+
+IMPORTANT:
+Replace these two files in your local project with the files at:
+frontend/Healthcare-Risk-Prediction/src/pages/Login.jsx
+frontend/Healthcare-Risk-Prediction/src/pages/Assessment.jsx
+
+Then stop the frontend server with Ctrl+C and restart:
+npm run dev
+
+Use the exact project folder you mentioned:
+C:\Users\Asus\OneDrive\Desktop\last project\Final mini project
+
+The pregnancy field is patient context only; it is not a model input.
